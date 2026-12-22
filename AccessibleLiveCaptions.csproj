@@ -38,8 +38,8 @@
     <!-- System-audio + microphone capture (WASAPI); pure-managed, works on ARM64 -->
     <PackageReference Include="NAudio" Version="2.4.0" />
     <!-- On-device high-accuracy speech-to-text; CPU runtime supports win-arm64 -->
-    <PackageReference Include="Whisper.net" Version="1.9.1" />
-    <PackageReference Include="Whisper.net.Runtime" Version="1.9.1" />
+    <PackageReference Include="Whisper.net" Version="1.9.6" />
+    <PackageReference Include="Whisper.net.Runtime" Version="1.9.6" />
     <!-- On-device true-streaming speech-to-text (word-by-word captions). The native
          runtime is architecture-pinned, so the package name tracks $(RuntimeIdentifier):
          org.k2fsa.sherpa.onnx.runtime.win-arm64 / ...win-x64. -->
